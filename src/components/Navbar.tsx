@@ -2,7 +2,7 @@ import { Button } from "./ui/button";
 
 export function NavBar(){
   return (
-    <nav className="flex items-center justify-between px-6 py-y mx-w-7xl mx-auto">
+    <nav className="flex items-center justify-between px-6 py-4 mx-w-7xl mx-auto">
       <div className="text-xl font-bold text-white">
         Dev<span className="text-emerald-400">Flow</span>
       </div>
